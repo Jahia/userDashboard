@@ -3,4 +3,4 @@
 userDashboard: minor
 ---
 
-Removed the copyright line from the footer of the user dashboard.
+Removed the copyright line from the footer of the user dashboard in the legacy interface theme.
